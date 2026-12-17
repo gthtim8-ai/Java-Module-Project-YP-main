@@ -41,3 +41,5 @@ public class Main {
         scanner.close();
     }
 }
+// Практическая работа №1: 24 часа Ле-Мана
+
